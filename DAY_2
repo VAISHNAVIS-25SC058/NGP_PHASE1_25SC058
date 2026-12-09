@@ -1,1 +1,150 @@
-
+Q-1(name print)
+class Main{
+    public static void main(String[] args){
+        System.out.println("VAISHNAVI S");
+    }
+}
+Q-2(address print)
+class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" BATCH");
+    }
+}
+Q-3(unit number)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        System.out.println(a%10);
+    }
+}
+Q-4(float value)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number:");
+        float a = sc.nextFloat();
+        System.out.printf("%.2f", a);
+    }
+}
+Q-5(first character print)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char ch  = sc.next().charAt(0);
+        System.out.print(ch);
+    }
+}
+Q-6(check given number is equal to 0)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n  = sc.nextInt();
+     if(n==0)
+        System.out.printf("Equal");
+    else
+        System.out.print("Not Equal");
+}
+}
+Q-7(Greatest of two numbers)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+     if(a>b)
+        System.out.printf(a+" is greater");
+    else
+        System.out.print(b+" is greater ");
+}
+}
+Q-8(Check the number is postive negative and zero)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+     if(a>0)
+        System.out.printf("Positive");
+    else if (a<0)
+        System.out.print("  Negative ");
+    else
+        System.out.print("Zero");
+}
+}
+Q-9( Divisible by 3 or not give remainder)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+     if(a%3==0)
+        System.out.printf("DIVISIBLE BY 3");
+    else
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+}
+}
+Q-10(hi hello)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+     if(a%3==0&&a%5==0)
+        System.out.printf("HIHELLO");
+    else if(a%5==0)
+        System.out.print("HELLO");
+    else if(a%3==0)
+        System.out.print("HI");
+    else
+        System.out.print("invalid");
+}
+}
+OR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+    if(a%5==0)
+        System.out.print("HELLO");
+    if(a%3==0)
+        System.out.print("HI");
+   
+}
+}
+Q-11(leap year program)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+    if(a%4==0&& a%100!=0||a%400==0)
+        System.out.print("Leap year");
+    else
+        System.out.print("NOT LEAP YEAR");
+   
+}
+}
+Q-12(bill)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+    if(a<=100)
+        System.out.print(a*10);
+    else if(a<=200)
+        System.out.print(1000+(a-100)*15);
+    else if(a<=300)
+    System.out.print(2500+(a-200)*20);
+    else
+    System.out.print(4500+(a-300)*25);
+   
+}
+}  
