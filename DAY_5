@@ -114,3 +114,187 @@ Advantages of Array
 4. Reduces the number of variables.  
 Syntax: 
 datatype arrayname[]=new datatype[];
+-------------------------------------------------------------------------------------
+QUESTION 4- ARRAY INTRODUCTION
+5
+10 20 30 40 50
+10 20 30 40 50 
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i] + " ");
+	}
+} 
+
+QUESTION 5-SUM OF ARRAY
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int sum=0;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+        for(int i=0;i<n;i++)
+        sum= sum+arr[i];
+        System.out.print(sum);
+	}
+} 
+
+QUESTION 6-FINDING ODD AND EVEN IN ARRAY
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int sum=0,ecount=0,ocount=0;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++){
+		arr[i]=sc.nextInt();
+        if(arr[i]%2==0){
+        ecount++;
+        }
+        else{
+        ocount++;
+        }}
+        System.out.println("even count:"+ecount);
+        System.out.println("odd count:"+ocount);
+        
+	}
+}  
+
+QUESTION 7- swapping 
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+	    int b= sc.nextInt();
+	    int temp=0;
+	    temp =a;
+	    a=b;
+	    b=temp;
+	    System.out.println(a,b);
+        
+	}
+}  
+
+QUESTION 8-SWAPPING WITH XOR
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+	    int b= sc.nextInt();
+	    a=a^b;
+	    b=a^b;
+	    a=a^b;
+	    System.out.println(a);
+        System.out.println(b);
+	}
+}  
+
+QUESTION 9- REVERSE OF ARRAY ELEMENT
+5
+10 20 30 40 50
+50 40 30 20 10 
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+        for(int i=n-1;i>=0;i--)
+        System.out.print(arr[i]+" ");
+	}
+}  
+
+QUESTION 10-ZOHO QUESTION
+5
+6 12 4 9 18
+average:12.00
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int sum=0,count=0;
+		float avg;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++){
+		arr[i]=sc.nextInt();
+        if(arr[i]%2==0&&arr[i]%3==0){
+            sum = sum+arr[i];
+            count++;
+        } }avg=sum/count;
+            System.out.printf("average:%.2f",avg);
+	}
+}  
+
+QUESTION 11- REVERSING OF ARRAY ELEMENT METHOD 2
+5
+10 20 30 40 50
+50 40 30 20 10 
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int s=0,e=n-1;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+        while(s<e){
+            int temp =arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+        }for(int i=0;i<n;i++)
+        System.out.print(arr[i]+ " ");
+        }}
+
+QUESTION 12- SEARCHING
+5
+10 20 30 40 50
+30
+not found
+not found
+found
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int s=0;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+		int k = sc.nextInt();
+        for(int i=0;i<n;i++){
+            if(arr[i]==k){
+            s++;
+            break;}
+            else
+            System.out.println("not found");
+        }
+        System.out.println("found");
+        }}
