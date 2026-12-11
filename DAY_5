@@ -298,3 +298,73 @@ import java.util.*;
         }
         System.out.println("found");
         }}
+
+QUESTION 13-SWAPPING first two NUMBERS IN ARRAY
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int s=0,e=s+1;
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+        while(s<e){
+            int temp =arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+        }for(int i=0;i<n;i++)
+        System.out.print(arr[i]+ " ");
+        }}
+
+QUESTION 14-SWAPPING ADJACENT NUMBERS
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        for (int i = 0; i < n - 1; i += 2) {
+            int temp = arr[i];
+            arr[i] = arr[i + 1];
+            arr[i + 1] = temp;
+        }
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+QUESTION 15- 
+5
+0 1 0 1 1
+0 0 1 1 1
+import java.util.*;
+ public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int zc=0,i;
+		for(i=0;i<n;i++){
+		     arr[i]=sc.nextInt();
+             if(arr[i]==0)
+             zc++;
+        }
+        for( i=0;i<zc;i++)
+        arr[i]=0;
+        for( i=zc;i<n;i++)
+        arr[i]=1;
+        for(i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+        
+        }
+         
+}
