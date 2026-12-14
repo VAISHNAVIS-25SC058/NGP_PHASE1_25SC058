@@ -198,4 +198,46 @@ public class Main
 	}
 }
 
-QUESTION 13-
+QUESTION 13- STRINGBUILDER CONCEPT -APPENDING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s1=sc.nextLine();
+		String s2=sc.nextLine();
+		StringBuilder obj = new StringBuilder(s1);
+		obj.append(s2);
+		System.out.println(obj);
+	}
+}
+
+QUESTION 14-DELETING ELEMENTS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s1=sc.nextLine();
+		int s=sc.nextInt();
+		int e=sc.nextInt();
+		StringBuilder obj = new StringBuilder(s1);
+		obj.delete(s,e);
+		System.out.println(obj);
+	}
+}
+
+QUESTION 15-DELETE AT POSITION 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s1=sc.nextLine();
+		int s=sc.nextInt();
+		StringBuilder obj = new StringBuilder(s1);
+		obj.deleteCharAt(s);
+		System.out.println(obj);
+	}
+}
+
