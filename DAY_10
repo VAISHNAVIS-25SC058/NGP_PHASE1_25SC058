@@ -135,4 +135,34 @@ public class Main
 -------------ERROR------------------
 cannot inherit from final A
 
-QUESTION 6-
+QUESTION 6- SUPER KEYWORD
+import java.util.*;
+class A{
+    int a=10;
+    A(){
+        System.out.println("super class constructor");
+    }
+    void display(){
+        System.out.println("super class");
+    }
+}
+class B extends A{
+	int a=15;
+	B(){
+	    super();
+		System.out.println("sub class constructor");
+	}
+	void display(){
+	    super.display();
+	    System.out.println("sub class display method");
+	    System.out.println("super class variable: "+super.a);
+	}
+}
+class Main{
+    public static void main (String[] args) {
+        B b =new B();
+        b.display();
+    }
+}
+
+QUESTION 11-
