@@ -1,1 +1,20 @@
-
+QUESTION 1- INHERITANCE INTRODUCTION
+import java.util.*;
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		father f = new father();
+		f.gen1();
+		f.gen2();
+	}
+}
