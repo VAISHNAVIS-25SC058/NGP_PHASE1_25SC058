@@ -1,4 +1,4 @@
-QUESTION 1- INHERITANCE INTRODUCTION
+QUESTION 1- SINGLE INHERITANCE 
 import java.util.*;
 class grandfather{
     void gen1(){
@@ -18,3 +18,97 @@ public class Main
 		f.gen2();
 	}
 }
+
+QUESTION 2-HERIARCHAL
+import java.util.*;
+class grandfather{
+    void gen3(){
+        System.out.println("grand father");
+    }
+}
+class daugther extends grandfather {
+    void gen1(){
+        System.out.println("daugther");
+    }
+}
+class son extends grandfather{
+    void gen2(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		son s = new son();
+		daugther d=new daugther();
+		s.gen3();
+		d.gen1();
+		s.gen2();
+	}
+}
+
+QUESTION3- MULTILEVEL
+import java.util.*;
+
+class grandfather {
+    void gen3() {
+        System.out.println("grand father");
+    }
+}
+class father extends grandfather {
+    void gen1() {
+        System.out.println("father");
+    }
+}
+class son extends father {
+    void gen2() {
+        System.out.println("son");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        son s = new son();
+        s.gen3();
+        s.gen1();
+        s.gen2();
+    }
+}
+
+QUESTION 4-HYBRID 
+import java.util.*;
+class A{
+    void gen(){
+        System.out.println("father");
+    }
+}
+class B extends A {
+    void gen1(){
+        System.out.println("mother");
+    }
+}
+class C extends B{
+    void gen2(){
+        System.out.println("son");
+    }
+}
+class D extends B{
+    void gen3(){
+        System.out.println("daugther");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    C c =new C();
+	    c.gen2();
+	    c.gen1();
+	    c.gen();
+	    D d=new D();
+	    d.gen3();
+	    d.gen1();
+	    d.gen();
+	    
+	}
+}
+
+QUESTION 5-
