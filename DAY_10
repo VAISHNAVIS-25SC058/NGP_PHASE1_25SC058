@@ -111,4 +111,28 @@ public class Main
 	}
 }
 
-QUESTION 5-
+QUESTION 5- FINAL CLASS
+import java.util.*;
+final class A{
+    void gen(){
+        System.out.println("father");
+    }
+}
+class B extends A {
+    void gen1(){
+        System.out.println("mother");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    B b =new B();
+	    b.gen();
+	    b.gen1();
+	    
+	}
+}
+-------------ERROR------------------
+cannot inherit from final A
+
+QUESTION 6-
