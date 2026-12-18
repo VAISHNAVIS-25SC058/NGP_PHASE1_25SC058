@@ -1,0 +1,46 @@
+QUESTION 1-POLYMORPHISM
+//DIFFERENT NUMBER OF PARAMETERS
+import java.util.*;
+class Main
+{  void add(int a,int b){
+    System.out.println(a+b);
+}  
+ void add(int a,int b,int c){
+     System.out.println(a+b+c);
+}  
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a= sc.nextInt();
+        int b= sc.nextInt();
+        int c= sc.nextInt();
+        Main d= new Main();
+        d.add(a,b);
+        d.add(a,b,c);
+    }
+}
+
+QUESTION 2-POLYMORPHISM
+//DIFFERENT TYPES OF PARAMETERS
+import java.util.*;
+class Main
+{  void add(int a,float b){
+    System.out.println("Integer:"+a);
+    System.out.println("float:"+b);
+}  
+ void add(double c,String d){
+     System.out.println("double:"+c);
+     System.out.println("String:"+d);
+}  
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a= sc.nextInt();
+        float b= sc.nextFloat();
+        double c= sc.nextDouble();
+        String d=sc.next();
+        Main e= new Main();
+        e.add(a,b);
+        e.add(c,d);
+    }
+}
+
+QUESTION 3-
