@@ -1,4 +1,5 @@
 QUESTION 1- SINGLE INHERITANCE 
+
 import java.util.*;
 class grandfather{
     void gen1(){
