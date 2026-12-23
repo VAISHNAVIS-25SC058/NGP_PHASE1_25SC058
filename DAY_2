@@ -145,6 +145,5 @@ class Main{
     System.out.print(2500+(a-200)*20);
     else
     System.out.print(4500+(a-300)*25);
-   
 }
 }  
