@@ -115,3 +115,37 @@ class Main {
     }
 }
 
+QUESTION 8 - POWER OF THE GIVEN BASE AND POWER
+import java.util.*;
+class Main
+{ 
+    static int power(int b,int p){
+        if(p==0)
+        return 1;
+        return b*power(b,p-1);
+        
+    }
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int b = sc.nextInt();
+		int p=sc.nextInt();
+		System.out.println(power(b,p));
+	}
+}
+
+QUESTION 9 - COUNTING NUMBER OF DIGITS
+import java.util.*;
+
+class Main {
+    static int countDigits(int n) {
+        if (n >= -9 && n <= 9) {
+            return 1;
+        }
+        return 1 + countDigits(n / 10);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println(countDigits(n));
+    }
+}
