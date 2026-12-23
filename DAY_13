@@ -1,4 +1,5 @@
 QUESTION 1-
+
 1. add()
 Adds an element to the HashSet. Duplicate elements are not allowed.
 HashSet<Integer> hs = new HashSet<>();
