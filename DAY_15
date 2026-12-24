@@ -41,4 +41,24 @@ public class Main
 	}
 }
 
-QUESTION 3- 
+QUESTION 3- REVERSE ELEMENT IN ARRAY USING RECURSION
+import java.util.*;
+public class Main {
+    static void rev(int arr[],int n){
+        if(n<=1) return;
+        int temp=arr[arr.length-n];
+        arr[arr.length-n]=arr[n-1];
+        arr[n-1]=temp;
+        rev(arr,n-1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++) arr[i]=sc.nextInt();
+        rev(arr,n);
+        for(int i=0;i<n;i++) System.out.print(arr[i]+" ");
+    }
+}
+
+QUESTION 4-
