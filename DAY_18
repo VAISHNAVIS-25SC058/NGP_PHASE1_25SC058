@@ -1,0 +1,212 @@
+QUESTION 1- STACK USING ARRAY
+import java.util.*;
+class Stack{
+    int n;
+    int arr[];
+    int top;
+    Stack(int size){
+        this.n=size;
+        arr=new int[size];
+        this.top=-1;
+    }
+    void push(int d){
+        if(top==n-1){
+            System.out.print("Stack overflow");
+            return;
+        }
+        arr[++top]=d;
+        System.out.print("Stack underflow");
+        return;
+    }
+    void pop(){
+        if(top==-1){
+            System.out.print("Stack underflow");
+            return;
+        }
+        System.out.println(arr[top]+" ");
+        top--;
+    }
+    void peek(){
+        if(top == -1){
+            System.out.print("Stack underflow");
+            return;
+        }
+        System.out.println(arr[top]+" ");
+    }
+    void display(){
+        if(top==-1){
+            System.out.print("Stack underflow");
+            return;
+        }
+        for(int i=top;i>=0;i--)
+        System.out.print(arr[i]+" ");
+        System.out.println();
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int size = sc.nextInt();
+   Stack s = new Stack(size);
+   while(true){
+   System.out.println("1.push");
+   System.out.println("2.pop");
+   System.out.println("3.peek");
+   System.out.println("4.display");
+   System.out.println("5.exit");
+   int n = sc.nextInt();
+   switch(n){
+        case 1:
+           System.out.print("Enter the element:");
+           int d = sc.nextInt();
+           s.push(d);
+           break;
+        case 2:
+             s.pop();
+             break;
+        case 3:
+            s.peek();
+            break;
+        case 4:
+            s.display();
+            break;
+        case 5:
+            return;
+        default:
+            System.out.println("inavalid input");
+   }
+   }
+}
+}
+
+QUESTION 2- STACK USING ARRAY
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+        this.top=null;
+    }
+    void push(int d){
+        Node n = new Node(d);
+        n.next=top;
+        top=n;
+        System.out.print(top.data);
+    }
+    void pop(){
+        if(top==null){
+            System.out.print("Stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+        top=top.next;
+    }
+    void peek(){
+        if(top == null){
+            System.out.print("Stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+    }
+    void display(){
+        if(top==null){
+            System.out.print("Stack underflow");
+            return;
+        }
+        Node temp=top;
+        while(temp!=null){
+        System.out.print(top.data+" ");
+        temp = temp.next;
+        }
+        System.out.println();
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   Stack s = new Stack();
+   while(true){
+   System.out.println("1.push");
+   System.out.println("2.pop");
+   System.out.println("3.peek");
+   System.out.println("4.display");
+   System.out.println("5.exit");
+   int n = sc.nextInt();
+   switch(n){
+        case 1:
+           System.out.print("Enter the element:");
+           int d = sc.nextInt();
+           s.push(d);
+           break;
+        case 2: 
+             s.pop();
+             break;
+        case 3:
+            s.peek();
+            break;
+        case 4:
+            s.display();
+            break;
+        case 5:
+            return;
+        default:
+            System.out.println("inavalid input");
+   }
+   }
+}
+}
+
+QUESTION 3- BALANCING BRACES
+import java.util.*;
+class Main{
+    static char arr[];
+    static int top=-1;
+    static void push(char ch){
+        arr[++top]=ch;
+    }
+   static char pop(){
+        return arr[top--] ;
+        
+    }
+    static boolean isEmpty(){
+        return top==-1;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc .nextLine();
+        int n = str.length();
+        arr = new char[n];
+        boolean valid = true;
+        for(int i=0;i<n;i++){
+            char ch = str.charAt(i);
+            if(ch =='(' || ch =='{' || ch =='[')
+            push(ch);
+            else if (ch ==')' || ch =='}' || ch ==']'){
+                if(isEmpty()){
+                    valid =false;
+                    break;
+                }
+                char t=pop();
+                if((ch==')'&& t!='(')|| (ch =='}'&& t!='{')|| (ch ==']'&& t!='[')){
+                    valid = false;
+                    break;
+                }
+            }
+        }
+        if(!isEmpty())
+        valid = false;
+        if(valid)
+        System.out.print("valid");
+        else
+        System.out.print("invalid");
+    }
+}
